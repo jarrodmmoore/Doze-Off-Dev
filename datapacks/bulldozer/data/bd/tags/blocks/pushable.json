@@ -1,0 +1,32 @@
+{
+    "values": [
+	"minecraft:oak_planks",
+	"minecraft:dirt",
+	"minecraft:gravel",
+	"minecraft:grass_block",
+	"minecraft:ice",
+	"minecraft:piston",
+	"minecraft:oak_leaves",
+	"minecraft:acacia_leaves",
+	"minecraft:slime_block",
+	"minecraft:honey_block",
+	"minecraft:melon",
+	"minecraft:barrel",
+	"minecraft:spruce_fence_gate",
+	"minecraft:birch_fence_gate",
+	"minecraft:jungle_fence_gate",
+	"minecraft:acacia_fence_gate",
+	"minecraft:dark_oak_fence_gate",
+	"minecraft:white_wool",
+	"minecraft:black_wool",
+	"minecraft:packed_ice",
+	"minecraft:prismarine_wall",
+	"minecraft:sandstone_wall",
+	"minecraft:diorite_wall",
+	"minecraft:polished_blackstone_wall",
+	"minecraft:red_nether_brick_wall",
+	"minecraft:end_stone_brick_wall",
+	"minecraft:blackstone_wall",
+	"minecraft:polished_blackstone_brick_wall"
+	]
+}

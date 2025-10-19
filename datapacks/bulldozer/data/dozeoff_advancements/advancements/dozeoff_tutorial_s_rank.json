@@ -1,0 +1,26 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Tutorial: S Rank!",
+            "color": "aqua",
+            "bold": true
+        },
+        "description": {
+            "text": "Complete the Tutorial puzzle set in 430 moves or less."
+        },
+        "icon": {
+            "item": "minecraft:lectern"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "dozeoff10": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "dozeoff_advancements:dozeoff_tutorial_complete"
+}

@@ -1,0 +1,26 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Doze Off: S Rank!",
+            "color": "gold",
+            "bold": true
+        },
+        "description": {
+            "text": "Complete the Doze Off puzzle set in less than 4350 moves."
+        },
+        "icon": {
+            "item": "minecraft:dark_oak_fence_gate"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "dozeoff3": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "dozeoff_advancements:dozeoff_complete"
+}

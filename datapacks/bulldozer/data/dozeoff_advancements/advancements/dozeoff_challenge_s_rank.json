@@ -1,0 +1,26 @@
+{
+    "__comment": "Made with TheDestruc7i0n's advancements generator: https://advancements.thedestruc7i0n.ca",
+    "display": {
+        "title": {
+            "text": "Challenge: S Rank",
+            "color": "light_purple",
+            "bold": true
+        },
+        "description": {
+            "text": "Complete the Challenge puzzle set in 6250 moves."
+        },
+        "icon": {
+            "item": "minecraft:pumpkin"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": false,
+        "hidden": false
+    },
+    "criteria": {
+        "dozeoff7": {
+            "trigger": "minecraft:impossible"
+        }
+    },
+    "parent": "dozeoff_advancements:dozeoff_challenge_complete"
+}

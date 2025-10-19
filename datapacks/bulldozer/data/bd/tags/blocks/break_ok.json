@@ -1,0 +1,14 @@
+{
+    "values": [
+	"minecraft:dirt",
+	"minecraft:grass_block",
+	"minecraft:oak_leaves",
+	"minecraft:acacia_leaves",
+	"minecraft:air",
+	"minecraft:water",
+	"minecraft:dark_oak_fence",
+	"minecraft:spruce_trapdoor",
+	"minecraft:birch_trapdoor",
+	"minecraft:scaffolding"
+	]
+}
